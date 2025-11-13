@@ -65,7 +65,3 @@ pip install -r requirements.txt
 
 * [Kaggle Credit Card Fraud Detection Dataset](https://www.kaggle.com/mlg-ulb/creditcardfraud)
 * [Imbalanced-learn Documentation](https://imbalanced-learn.org/)
-
----
-
-If you want, I can make an **even sleeker, visually appealing version with badges, tables for metrics, and quick “Getting Started” instructions**—perfect for GitHub landing. Do you want me to do that?
